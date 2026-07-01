@@ -1,5 +1,5 @@
 # Hugo
-title = "My Docs"
+title = "Bonfire's documentation"
 description = "Congrats on setting up a new Doks project!"
 images = ["cover.png"]
 
@@ -56,7 +56,7 @@ mathEngine = "KaTeX" # "KaTeX" (default) or "MathJax"
   scrollSpy = true # true (default) or false
 
   # Multilingual
-  multilingualMode = false # false (default) or true
+  multilingualMode = true # false (default) or true
   showMissingLanguages = true # whether or not to show untranslated languages in the language menu; true (default) or false
 
   # Versioning
